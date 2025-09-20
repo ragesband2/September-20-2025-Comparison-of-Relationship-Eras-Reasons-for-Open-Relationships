@@ -1,0 +1,334 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relationship Era Comparison</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f2f5;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            padding: 25px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        .reason-box {
+            background-color: #e8f5e8;
+            border-left: 4px solid #4CAF50;
+            padding: 15px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .reason-box:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .image-container {
+            display: none;
+            margin-top: 15px;
+            position: relative;
+        }
+
+        .image-container img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            transition: filter 2s ease, box-shadow 2s ease;
+        }
+
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #ff0000; }
+            to { box-shadow: 0 0 20px #ffff00, 0 0 30px #ff6600; }
+        }
+
+        .color-changing {
+            animation: colorChange 2s infinite;
+        }
+
+        @keyframes colorChange {
+            0% { filter: hue-rotate(0deg); }
+            33% { filter: hue-rotate(120deg); }
+            66% { filter: hue-rotate(240deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+
+        .voice-button {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .voice-button:hover {
+            background-color: #45a049;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Comparison of Relationship Eras & Reasons for Open Relationships</h1>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Relationship Era</th>
+                    <th>Description</th>
+                    <th>Challenges</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Monogamy Era</strong></td>
+                    <td>The traditional approach where commitment is exclusive to one partner.</td>
+                    <td>Lack of freedom, potential for boredom, pressure to conform to societal expectations.</td>
+                </tr>
+                <tr>
+                    <td><strong>Bigamy Era</strong></td>
+                    <td>An illegal practice in most places involving being married to multiple partners simultaneously.</td>
+                    <td>Legal consequences, emotional complications, trust issues between partners.</td>
+                </tr>
+                <tr>
+                    <td><strong>Ex Era</strong></td>
+                    <td>A period focused on dealing with past relationships and moving forward.</td>
+                    <td>Baggage from previous relationships, difficulty trusting new partners, comparison with exes.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>Reasons for Preferring Open Relationships Over Closed Ones</h2>
+        
+        <div class="reason-box" onclick="toggleContent('reason1')">
+            <h3>1. Freedom to Explore Connections</h3>
+            <p>In open relationships, you can maintain meaningful connections without feeling confined by traditional boundaries.</p>
+            <button class="voice-button" onclick="speakText('reason1-text')">Listen to Voice</button>
+            <div id="reason1" class="image-container hidden">
+                <img src="https://picsum.photos/seed/open1/600/300.jpg" alt="Open relationship concept">
+                <button class="voice-button" onclick="speakText('reason1-image')">Describe Image</button>
+            </div>
+        </div>
+
+        <div class="reason-box" onclick="toggleContent('reason2')">
+            <h3>2. Avoiding Pressure of Exclusivity</h3>
+            <p>Many people feel pressured in monogamous relationships to commit prematurely before they're ready.</p>
+            <button class="voice-button" onclick="speakText('reason2-text')">Listen to Voice</button>
+            <div id="reason2" class="image-container hidden">
+                <img src="https://picsum.photos/seed/pressure/600/300.jpg" alt="Pressure illustration">
+                <button class="voice-button" onclick="speakText('reason2-image')">Describe Image</button>
+            </div>
+        </div>
+
+        <div class="reason-box" onclick="toggleContent('reason3')">
+            <h3>3. Genuine Love Isn't Compromised</h3>
+            <p>True love shouldn't require sacrificing your authentic self or desires for the sake of exclusivity.</p>
+            <button class="voice-button" onclick="speakText('reason3-text')">Listen to Voice</button>
+            <div id="reason3" class="image-container hidden">
+                <img src="https://picsum.photos/seed/genuinelove/600/300.jpg" alt="Love concept">
+                <button class="voice-button" onclick="speakText('reason3-image')">Describe Image</button>
+            </div>
+        </div>
+
+        <div class="reason-box" onclick="toggleContent('reason4')">
+            <h3>4. Friendzone as Foundation</h3>
+            <p>Starting as friends allows genuine connection to develop naturally without pressure, leading to more authentic relationships.</p>
+            <button class="voice-button" onclick="speakText('reason4-text')">Listen to Voice</button>
+            <div id="reason4" class="image-container hidden">
+                <img src="https://picsum.photos/seed/friendzone/600/300.jpg" alt="Friendship concept">
+                <button class="voice-button" onclick="speakText('reason4-image')">Describe Image</button>
+            </div>
+        </div>
+
+        <div class="reason-box" onclick="toggleContent('reason5')">
+            <h3>5. Loyalty Without Possessiveness</h3>
+            <p>In open relationships, loyalty means honesty and respect rather than possessive control over a partner's choices.</p>
+            <button class="voice-button" onclick="speakText('reason5-text')">Listen to Voice</button>
+            <div id="reason5" class="image-container hidden">
+                <img src="https://picsum.photos/seed/loyalty/600/300.jpg" alt="Loyalty concept">
+                <button class="voice-button" onclick="speakText('reason5-image')">Describe Image</button>
+            </div>
+        </div>
+
+        <div class="reason-box" onclick="toggleContent('reason6')">
+            <h3>6. Age Brings Wisdom</h3>
+            <p>By your 30s, you understand what you truly want and deserve, making informed decisions about relationships.</p>
+            <button class="voice-button" onclick="speakText('reason6-text')">Listen to Voice</button>
+            <div id="reason6" class="image-container hidden">
+                <img src="https://picsum.photos/seed/agewisdom/600/300.jpg" alt="Age wisdom concept">
+                <button class="voice-button" onclick="speakText('reason6-image')">Describe Image</button>
+            </div>
+        </div>
+
+        <div class="reason-box" onclick="toggleContent('reason7')">
+            <h3>7. No Rush, No Pressure</h3>
+            <p>Open relationships allow natural progression without societal pressure to "settle down" before you're ready.</p>
+            <button class="voice-button" onclick="speakText('reason7-text')">Listen to Voice</button>
+            <div id="reason7" class="image-container hidden">
+                <img src="https://picsum.photos/seed/norush/600/300.jpg" alt="No rush concept">
+                <button class="voice-button" onclick="speakText('reason7-image')">Describe Image</button>
+            </div>
+        </div>
+
+        <div class="reason-box" onclick="toggleContent('reason8')">
+            <h3>8. Women Taking Initiative</h3>
+            <p>In healthy relationships, women should feel empowered to make the first move without fear of judgment or rejection.</p>
+            <button class="voice-button" onclick="speakText('reason8-text')">Listen to Voice</button>
+            <div id="reason8" class="image-container hidden">
+                <img src="https://picsum.photos/seed/womentakelead/600/300.jpg" alt="Women initiative concept">
+                <button class="voice-button" onclick="speakText('reason8-image')">Describe Image</button>
+            </div>
+        </div>
+
+        <div class="reason-box" onclick="toggleContent('reason9')">
+            <h3>9. Moving On Without Baggage</h3>
+            <p>Open relationships encourage healing after breakups by focusing on the present rather than dwelling on the past.</p>
+            <button class="voice-button" onclick="speakText('reason9-text')">Listen to Voice</button>
+            <div id="reason9" class="image-container hidden">
+                <img src="https://picsum.photos/seed/movingon/600/300.jpg" alt="Moving on concept">
+                <button class="voice-button" onclick="speakText('reason9-image')">Describe Image</button>
+            </div>
+        </div>
+
+        <div class="reason-box" onclick="toggleContent('reason10')">
+            <h3>10. Third Party Perspective</h3>
+            <p>External perspectives can help individuals see relationship dynamics clearly and make healthier choices.</p>
+            <button class="voice-button" onclick="speakText('reason10-text')">Listen to Voice</button>
+            <div id="reason10" class="image-container hidden">
+                <img src="https://picsum.photos/seed/thirdparty/600/300.jpg" alt="Third party perspective">
+                <button class="voice-button" onclick="speakText('reason10-image')">Describe Image</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleContent(id) {
+            const element = document.getElementById(id);
+            if (element.classList.contains('hidden')) {
+                element.classList.remove('hidden');
+                // Apply visual effects
+                setTimeout(() => {
+                    const img = element.querySelector('img');
+                    img.classList.add('color-changing');
+                    setTimeout(() => {
+                        img.classList.remove('color-changing');
+                        img.classList.add('glow-effect');
+                    }, 2000);
+                }, 100);
+            } else {
+                element.classList.add('hidden');
+            }
+        }
+
+        function speakText(elementId) {
+            const textElement = document.getElementById(elementId);
+            if (!textElement) return;
+            
+            const text = textElement.textContent || textElement.innerText;
+            
+            if ('speechSynthesis' in window) {
+                const utterance = new SpeechSynthesisUtterance(text);
+                utterance.rate = 0.9;
+                utterance.pitch = 1;
+                speechSynthesis.speak(utterance);
+            } else {
+                alert('Sorry, your browser doesn\\'t support text-to-speech.');
+            }
+        }
+
+        // Initialize some default text content for voice synthesis
+        document.addEventListener('DOMContentLoaded', function() {
+            // Set up text content for each reason
+            const reasonTexts = [
+                {id: 'reason1-text', text: 'In open relationships, you can maintain meaningful connections without feeling confined by traditional boundaries.'},
+                {id: 'reason2-text', text: 'Many people feel pressured in monogamous relationships to commit prematurely before they\\'re ready.'},
+                {id: 'reason3-text', text: 'True love shouldn\\'t require sacrificing your authentic self or desires for the sake of exclusivity.'},
+                {id: 'reason4-text', text: 'Starting as friends allows genuine connection to develop naturally without pressure, leading to more authentic relationships.'},
+                {id: 'reason5-text', text: 'In open relationships, loyalty means honesty and respect rather than possessive control over a partner\\'s choices.'},
+                {id: 'reason6-text', text: 'By your 30s, you understand what you truly want and deserve, making informed decisions about relationships.'},
+                {id: 'reason7-text', text: 'Open relationships allow natural progression without societal pressure to "settle down" before you\\'re ready.'},
+                {id: 'reason8-text', text: 'In healthy relationships, women should feel empowered to make the first move without fear of judgment or rejection.'},
+                {id: 'reason9-text', text: 'Open relationships encourage healing after breakups by focusing on the present rather than dwelling on the past.'},
+                {id: 'reason10-text', text: 'External perspectives can help individuals see relationship dynamics clearly and make healthier choices.'}
+            ];
+
+            // Set up image description texts
+            const imageDescriptions = [
+                {id: 'reason1-image', text: 'An image showing diverse connections and relationships in an open setting, representing the freedom to explore various connections without traditional constraints.'},
+                {id: 'reason2-image', text: 'An illustration depicting pressure and constraint, symbolizing how traditional relationships can feel confining and restrictive.'},
+                {id: 'reason3-image', text: 'A conceptual image showing authenticity and true connection, emphasizing that genuine love shouldn\\'t compromise one\\'s true self.'},
+                {id: 'reason4-image', text: 'An image portraying friendship and genuine connection, illustrating how starting as friends creates a strong foundation for authentic relationships.'},
+                {id: 'reason5-image', text: 'A visual representation of loyalty based on mutual respect rather than possession, highlighting the difference between healthy and possessive relationships.'},
+                {id: 'reason6-image', text: 'An image symbolizing maturity and wisdom, showing how life experience leads to better understanding of what one wants in relationships.'},
+                {id: 'reason7-image', text: 'A depiction of natural progression and growth, emphasizing the importance of allowing relationships to develop at their own pace.'},
+                {id: 'reason8-image', text: 'An empowering image showing women taking initiative, representing the importance of female agency in modern relationships.'},
+                {id: 'reason9-image', text: 'A visual metaphor for moving forward and healing, illustrating how open relationships facilitate recovery after heartbreak.'},
+                {id: 'reason10-image', text: 'An image showing external perspectives and viewpoints, demonstrating how outside input can provide valuable insights into relationship dynamics.'}
+            ];
+
+            // Create hidden elements for text-to-speech
+            reasonTexts.forEach(item => {
+                const div = document.createElement('div');
+                div.id = item.id;
+                div.textContent = item.text;
+                div.style.display = 'none';
+                document.body.appendChild(div);
+            });
+
+            imageDescriptions.forEach(item => {
+                const div = document.createElement('div');
+                div.id = item.id;
+                div.textContent = item.text;
+                div.style.display = 'none';
+                document.body.appendChild(div);
+            });
+        });
+    </script>
+</body>
+</html>
